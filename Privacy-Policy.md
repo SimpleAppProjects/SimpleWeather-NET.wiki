@@ -25,3 +25,5 @@ Allows access to approximate (network-based) or precise (GPS) location. This per
 [MET.no](https://www.met.no/en/About-us/privacy)
 
 [Bing Maps](https://privacy.microsoft.com/en-us/privacystatement)
+
+[National Weather Service (NOAA)](https://www.weather.gov/privacy)
