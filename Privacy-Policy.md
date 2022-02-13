@@ -16,14 +16,18 @@ Allows access to approximate (network-based) or precise (GPS) location. This per
 
 # Weather Provider Privacy Policies
 
-[HERE](https://legal.here.com/privacy/policy)
-
-[Yahoo Weather](https://policies.yahoo.com/us/en/yahoo/privacy/index.htm)
-
-[OpenWeatherMap](https://openweathermap.org/privacy-policy)
+[HERE Weather](https://legal.here.com/privacy/policy)
 
 [MET.no](https://www.met.no/en/About-us/privacy)
+
+[OpenWeatherMap](https://openweathermap.org/privacy-policy)
 
 [Bing Maps](https://privacy.microsoft.com/en-us/privacystatement)
 
 [National Weather Service (NOAA)](https://www.weather.gov/privacy)
+
+[WeatherUnlocked](http://www.weatherunlocked.com/privacy-policy)
+
+[WeatherAPI.com](https://www.weatherapi.com/privacy.aspx)
+
+[Tomorrow.io](https://www.tomorrow.io/legal/product-privacy-policy/)
